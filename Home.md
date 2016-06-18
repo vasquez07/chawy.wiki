@@ -1,1 +1,1 @@
-`[repo](https://github.com/vasquez07/chawy/tree/master/repository.chawy)`Welcome to the chawy wiki!
+`[repo](https://github.com/vasquez07/chawy/blob/master/repository.chawy/repository.chawy.zip`Welcome to the chawy wiki!
